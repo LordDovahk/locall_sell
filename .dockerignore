@@ -1,0 +1,11 @@
+.git
+.env
+*.bak
+*.log
+*.ps1
+*.bat
+*.conf
+red/
+docs/
+database/*.sql
+!database/schema.sql

@@ -1,0 +1,6 @@
+# Copia este archivo como "backup.cnf" (NO se versiona) y pon la contrasena del usuario locall_backup.
+[client]
+user=locall_backup
+password=CAMBIAR_ESTA_CONTRASENA
+host=127.0.0.1
+port=3306

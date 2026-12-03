@@ -1,0 +1,10 @@
+.env
+*.bak
+*.log
+*.ps1
+*.bat
+*.conf
+*.key
+*.crt
+red/
+docs/

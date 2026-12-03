@@ -1,0 +1,2 @@
+# Apache 2.4: ningun acceso web directo a esta carpeta
+Require all denied
